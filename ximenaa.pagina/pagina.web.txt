@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Estadio Akron - La Casa de Chivas</title>
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body {
+      font-family: 'Segoe UI', Arial, sans-serif;
+      scroll-behavior: smooth;
+      background: #f0f0f0;
+    }
+    nav {
+      background: #c41230;
+      padding: 15px;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      z-index: 1000;
+      text-align: center;
+    }
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin: 0 12px;
+      font-weight: bold;
+      font-size: 14px;
+    }
+    nav a:hover { text-decoration: underline; }
+    section {
+      padding: 100px 30px 60px;
+      min-height: 100vh;
+      text-align: center;
+    }
+    section:nth-child(odd) { background: white; }
+    section:nth-child(even) { background: #f9f9f9; }
+    h1, h2 { color: #c41230; margin-bottom: 20px; }
+    p {
+      max-width: 800px;
+      margin: 20px auto;
+      line-height: 1.8;
+      font-size: 18px;
+      color: #333;
+    }
+    img {
+      max-width: 90%;
+      height: auto;
+      border-radius: 15px;
+      margin: 25px 0;
+      box-shadow: 0 4px 15px rgba(0,0,0,0.2);
+    }
+    iframe {
+      max-width: 90%;
+      border-radius: 15px;
+      margin: 25px 0;
+    }
+    .redes a {
+      display: inline-block;
+      margin: 10px;
+      padding: 12px 25px;
+      background: #c41230;
+      color: white;
+      text-decoration: none;
+      border-radius: 8px;
+      font-weight: bold;
+    }
+    .redes a:hover { background: #8b0d22; }
+    form {
+      max-width: 600px;
+      margin: 30px auto;
+      text-align: left;
+    }
+    form input, form textarea {
+      width: 100%;
+      padding: 12px;
+      margin: 10px 0;
+      border: 2px solid #ddd;
+      border-radius: 8px;
+      font-size: 16px;
+    }
+    form button {
+      width: 100%;
+      padding: 15px;
+      background: #c41230;
+      color: white;
+      border: none;
+      border-radius: 8px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+    }
+    form button:hover { background: #8b0d22; }
+  </style>
+</head>
+<body>
+
+  <!-- Menú -->
+  <nav>
+    <a href="#sec1">Inicio</a>
+    <a href="#sec2">Historia</a>
+    <a href="#sec3">Arquitectura</a>
+    <a href="#sec4">Capacidad</a>
+    <a href="#sec5">Eventos</a>
+    <a href="#sec6">Video</a>
+    <a href="#sec7">Redes</a>
+    <a href="#sec8">Contacto</a>
+  </nav>
+
+  <!-- SECCIÓN 1: INICIO -->
+  <section id="sec1">
+    <h1>Estadio Akron</h1>
+    <p>La casa sagrada de las Chivas. Un coloso que late con el corazón rojiblanco en Zapopan, Jalisco.</p>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Estadio_Akron.jpg/1200px-Estadio_Akron.jpg" alt="Estadio Akron exterior">
+  </section>
+
+  <!-- SECCIÓN 2: HISTORIA -->
+  <section id="sec2">
+    <h2>Historia</h2>
+    <p>Inaugurado el 30 de julio de 2010, el Estadio Akron reemplaz
